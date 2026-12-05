@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Caroline Kech's frontend development and ICT portfolio.">
+    <meta name="theme-color" content="#f7f4ed">
+    <title>Caroline Kech | Frontend Developer &amp; ICT Professional</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo" aria-label="Caroline Kech home">
+            <span class="logo-box">CK</span>
+            <span><strong>Caroline Kech</strong><small>Frontend · ICT</small></span>
+        </a>
+
+        <nav id="navLinks" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="experience.html">Experience</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button id="themeBtn" class="theme-btn" type="button" aria-label="Switch to dark theme">☾</button>
+            <a href="contact.html" class="hire-btn">Let’s talk <span aria-hidden="true">↗</span></a>
+            <button id="menuBtn" class="menu-btn" type="button" aria-label="Open navigation menu"
+                    aria-controls="navLinks" aria-expanded="false">
+                <span class="menu-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="heroTitle">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="availability-dot"></span> Frontend · ICT · Technology</p>
+                <p class="hero-greeting">Hello, I’m</p>
+                <h1 class="hero-title" id="heroTitle">Caroline<br><span>Kech.</span></h1>
+                <p class="hero-role" aria-label="Frontend Developer and ICT Professional">
+                    <span class="typed-role" aria-hidden="true">Frontend Developer</span>
+                    <span class="typing-cursor" aria-hidden="true"></span>
+                </p>
+                <p class="hero-description">
+                    I create clear, responsive web experiences and enjoy exploring how
+                    technology can solve practical problems.
+                </p>
+
+                <div class="hero-actions hero-buttons">
+                    <a class="button button-primary" href="projects.html">
+                        Explore my work <span aria-hidden="true">↘</span>
+                    </a>
+                    <a class="button button-line" href="contact.html">Let’s connect</a>
+                </div>
+
+                <div class="hero-stack" aria-label="Core technologies">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-shape visual-shape-one" aria-hidden="true"></div>
+                <div class="visual-shape visual-shape-two" aria-hidden="true"></div>
+                <figure class="portrait">
+                    <img src="images/image5.jpg" alt="Portrait of Caroline Kech">
+                </figure>
+                <div class="portrait-note">
+                    <span class="note-mark" aria-hidden="true">✳</span>
+                    <span>Curious by nature.<br>Building with purpose.</span>
+                </div>
+                <span class="visual-index" aria-hidden="true">01 / 07</span>
+            </div>
+        </section>
+
+        <section class="home-areas reveal" aria-labelledby="areasTitle">
+            <div class="home-areas-heading">
+                <p class="eyebrow">Explore the portfolio</p>
+                <h2 id="areasTitle">A little about<br>what I do.</h2>
+            </div>
+            <a class="area-link" href="about.html"><span>01</span><strong>About me</strong><span aria-hidden="true">↗</span></a>
+            <a class="area-link" href="skills.html"><span>02</span><strong>Skills</strong><span aria-hidden="true">↗</span></a>
+            <a class="area-link" href="projects.html"><span>03</span><strong>Projects</strong><span aria-hidden="true">↗</span></a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a href="index.html" class="footer-logo">CK</a>
+        <p>© 2026 Caroline Kech. Designed and built with care.</p>
+        <a href="contact.html" class="footer-top">Get in touch ↗</a>
+    </footer>
+
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script defer src="js/script.js"></script>
+</body>
+</html>

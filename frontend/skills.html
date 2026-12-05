@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Frontend and technology skills Caroline Kech is developing.">
+    <title>Skills | Caroline Kech</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo" aria-label="Caroline Kech home">
+            <span class="logo-box">CK</span>
+            <span><strong>Caroline Kech</strong><small>Frontend · ICT</small></span>
+        </a>
+        <nav id="navLinks" aria-label="Main navigation">
+            <a href="index.html">Home</a><a href="about.html">About</a>
+            <a href="skills.html">Skills</a><a href="projects.html">Projects</a>
+            <a href="experience.html">Experience</a><a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+            <button id="themeBtn" class="theme-btn" type="button" aria-label="Switch to dark theme">☾</button>
+            <a href="contact.html" class="hire-btn">Let’s talk <span aria-hidden="true">↗</span></a>
+            <button id="menuBtn" class="menu-btn" type="button" aria-label="Open navigation menu"
+                    aria-controls="navLinks" aria-expanded="false">
+                <span class="menu-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="page-main">
+        <section class="page-heading reveal">
+            <p class="eyebrow"><span class="availability-dot"></span> Skills &amp; technologies</p>
+            <h1 class="page-title">Tools I’m growing <span>with.</span></h1>
+            <p class="page-lead">
+                A practical foundation in frontend development, with room to keep
+                learning and build experience through projects.
+            </p>
+        </section>
+
+        <section class="skill-grid skill-grid-page reveal" aria-label="Skills">
+            <article class="skill-card">
+                <span class="card-number">01</span>
+                <h2>Frontend</h2>
+                <p>Building the structure, styling, and interaction of websites.</p>
+                <div class="skill-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+            </article>
+            <article class="skill-card skill-card-accent">
+                <span class="card-number">02</span>
+                <h2>Responsive design</h2>
+                <p>Creating layouts that adapt to mobile, tablet, and desktop screens.</p>
+                <div class="skill-tags"><span>CSS Grid</span><span>Flexbox</span><span>Mobile-first</span></div>
+            </article>
+            <article class="skill-card">
+                <span class="card-number">03</span>
+                <h2>Accessible UI</h2>
+                <p>Using semantic structure and clear interactions to support usability.</p>
+                <div class="skill-tags"><span>Semantic HTML</span><span>Keyboard access</span></div>
+            </article>
+            <article class="skill-card skill-card-purple">
+                <span class="card-number">04</span>
+                <h2>ICT &amp; technology</h2>
+                <p>Exploring practical ways digital tools can support everyday work.</p>
+                <div class="skill-tags"><span>Digital fluency</span><span>Problem solving</span></div>
+            </article>
+        </section>
+
+        <p class="page-note reveal">This list reflects the current portfolio. More tools will be added as experience grows.</p>
+    </main>
+
+    <footer class="site-footer">
+        <a href="index.html" class="footer-logo">CK</a>
+        <p>© 2026 Caroline Kech. Designed and built with care.</p>
+        <a href="projects.html" class="footer-top">See projects ↗</a>
+    </footer>
+
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script defer src="js/script.js"></script>
+</body>
+</html>
