@@ -66,6 +66,34 @@
             </article>
         </section>
 
+        <section class="technology-wall reveal" aria-labelledby="technologyTitle">
+            <div class="home-section-heading">
+                <p class="eyebrow">Technology wall</p>
+                <h2 id="technologyTitle">Tools in my current toolkit.</h2>
+            </div>
+            <div class="technology-grid">
+                <button type="button" data-tech="HTML5" data-description="The semantic structure behind accessible web experiences." data-experience="Used in portfolio and interface projects.">HTML5</button>
+                <button type="button" data-tech="CSS3" data-description="Responsive layouts, typography, visual states and motion." data-experience="Used to build desktop and mobile layouts.">CSS3</button>
+                <button type="button" data-tech="JavaScript" data-description="Interactive behavior, form validation and browser functionality." data-experience="Used in interface interactions and this portfolio.">JavaScript</button>
+                <button type="button" data-tech="SQL" data-description="Structured queries and database operations." data-experience="Foundational database knowledge.">SQL</button>
+                <button type="button" data-tech="Git" data-description="Tracking changes and managing source code." data-experience="Used for project version control.">Git</button>
+                <button type="button" data-tech="VS Code" data-description="Writing, debugging and organizing web projects." data-experience="My primary development environment.">VS Code</button>
+            </div>
+            <aside id="technologyDetails" class="technology-details" aria-live="polite" hidden>
+                <p class="project-type" id="technologyName"></p>
+                <p id="technologyDescription"></p>
+                <small id="technologyExperience"></small>
+            </aside>
+        </section>
+
+        <section class="learning-section reveal" aria-labelledby="learningTitle">
+            <p class="section-label"><span>03</span> Currently exploring</p>
+            <div>
+                <h2 id="learningTitle">The next layer.</h2>
+                <div class="learning-tags"><span>Advanced JavaScript</span><span>React.js</span><span>Backend development</span><span>API integration</span></div>
+            </div>
+        </section>
+
         <p class="page-note reveal">This list reflects the current portfolio. More tools will be added as experience grows.</p>
     </main>
 

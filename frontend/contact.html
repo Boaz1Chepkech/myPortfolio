@@ -59,13 +59,20 @@
                 </div>
                 <div class="form-row">
                     <label for="subject">Subject</label>
-                    <input id="subject" name="subject" type="text" minlength="3"
-                           maxlength="120" required>
+                    <select id="subject" name="subject" required>
+                        <option value="" selected disabled>Choose a subject</option>
+                        <option>Website development</option>
+                        <option>UI implementation</option>
+                        <option>ICT support</option>
+                        <option>Collaboration</option>
+                        <option>General enquiry</option>
+                    </select>
                 </div>
                 <div class="form-row">
                     <label for="message">Message</label>
                     <textarea id="message" name="message" rows="6" minlength="10"
                               maxlength="5000" required></textarea>
+                    <small class="character-counter"><span id="messageCount">0</span>/5000</small>
                 </div>
                 <div class="honeypot" aria-hidden="true">
                     <label for="company">Leave this field empty</label>

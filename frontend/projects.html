@@ -39,8 +39,14 @@
             </p>
         </section>
 
+        <div class="project-filters reveal" aria-label="Filter projects">
+            <button type="button" class="active" data-filter="all">All</button>
+            <button type="button" data-filter="frontend">Frontend</button>
+            <button type="button" data-filter="javascript">JavaScript</button>
+        </div>
+
         <section class="project-grid reveal" aria-label="Portfolio projects">
-            <article class="project-card project-card-page">
+            <article class="project-card project-card-page" data-category="frontend javascript">
                 <div class="project-preview" aria-hidden="true">
                     <span class="preview-dot"></span>
                     <span class="preview-line preview-line-long"></span>

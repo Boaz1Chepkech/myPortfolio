@@ -1,5 +1,15 @@
 const contactForm = document.getElementById("contactForm");
 const contactStatus = document.getElementById("contactStatus");
+const messageInput = document.getElementById("message");
+const messageCount = document.getElementById("messageCount");
+
+if (messageInput && messageCount) {
+    const updateCount = function() {
+        messageCount.textContent = String(messageInput.value.length);
+    };
+    messageInput.addEventListener("input", updateCount);
+    updateCount();
+}
 
 contactForm.addEventListener("submit", async function(event) {
     event.preventDefault();
