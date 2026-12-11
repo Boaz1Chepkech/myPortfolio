@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 dotenv.config({ path: fileURLToPath(new URL("../../.env", import.meta.url)) });
 
 const router = Router();
+const contactRecipient = process.env.CONTACT_TO || "boazchepkoech@gmail.com";
 const limiter = rateLimit({
     windowMs: 15 * 60 * 1000,
     limit: 5,
@@ -45,7 +46,6 @@ router.post("/", limiter, async (req, res) => {
         process.env.SMTP_HOST,
         process.env.SMTP_USER,
         process.env.SMTP_PASS,
-        process.env.CONTACT_TO,
         process.env.CONTACT_FROM
     ];
 
@@ -73,7 +73,7 @@ router.post("/", limiter, async (req, res) => {
     try {
         await transporter.sendMail({
             from: process.env.CONTACT_FROM,
-            to: process.env.CONTACT_TO,
+            to: contactRecipient,
             replyTo: email,
             subject: `Portfolio contact: ${subject}`,
             text: `Name: ${name}\nEmail: ${email}\n\n${message}`
