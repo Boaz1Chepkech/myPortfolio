@@ -2,7 +2,7 @@ const contactForm = document.getElementById("contactForm");
 const contactStatus = document.getElementById("contactStatus");
 const messageInput = document.getElementById("message");
 const messageCount = document.getElementById("messageCount");
-const contactEmail = "boazchepkoech@gmail.com";
+const contactEmail = contactForm.dataset.recipientEmail || "boazchepkoech@gmail.com";
 
 function showDeliveryError(message) {
     contactStatus.replaceChildren(document.createTextNode(`${message} You can `));
